@@ -122,7 +122,7 @@
     },
     {
       "name": "bmad-tea",
-      "version": "4.10.3",
+      "version": "5.0.0",
       "description": "Murat, the Test Architect: risk-based test strategy, framework setup, automation, test review, NFR assessment, traceability, and release gates. (Requires bmad-core-tools)",
       "author": {
         "name": "Brian (BMad) Madison"
